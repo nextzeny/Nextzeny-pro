@@ -1,0 +1,29 @@
+html {
+        scroll-behavior: smooth;
+    }
+
+    body { 
+        font-family: 'Inter', sans-serif; 
+        background-color: black; 
+        color: #d1d5db; 
+        margin: 0; 
+        overflow-x: hidden;
+    }
+    
+    .selection\:bg-emerald-500 ::selection { background-color: #10b981; color: black; }
+    
+    input[type='range'] { -webkit-appearance: none; width: 100%; background: transparent; }
+    input[type='range']::-webkit-slider-runnable-track { width: 100%; height: 12px; cursor: pointer; background: #1f2937; border-radius: 8px; }
+    input[type='range']::-webkit-slider-thumb { height: 24px; width: 24px; border-radius: 50%; background: #10b981; cursor: pointer; -webkit-appearance: none; margin-top: -6px; box-shadow: 0 0 10px rgba(16,185,129,0.4); }
+    
+    .animate-in { animation: fadeIn 0.7s ease-out; }
+    @keyframes fadeIn { from { opacity: 0; transform: scale(0.95); } to { opacity: 1; transform: scale(1); } }
+
+    /* Smooth Transition for the Claim Button */
+    .btn-claim-transition {
+        transition: background-color 3000ms cubic-bezier(0.4, 0, 0.2, 1), transform 150ms ease;
+    }
+    .btn-claim-active {
+        transition: none !important; /* Instant change to red */
+    }
+</style>
